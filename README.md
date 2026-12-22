@@ -66,6 +66,8 @@ nothing.
 - A tutorial. For a hand-written Polars guide, see the `polars` skill in
   [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills/tree/main/skills/polars) (MIT).
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/polars-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
